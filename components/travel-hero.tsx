@@ -5,7 +5,7 @@ import { useState } from 'react'
 import { ArrowDown, ArrowRight } from 'lucide-react'
 
 const slides = [
-  { place: 'THE MOUNTAINS ARE CALLING', image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2000&q=85', title: <>Go somewhere<br />that <em>moves you.</em></>, description: 'Find the places, people and moments that make a journey unforgettable.', destination: 'Kashmir' },
+  { place: 'THE MOUNTAINS ARE CALLING', image: '/indian-travellers-kashmir.png', title: <>Go somewhere<br />that <em>moves you.</em></>, description: 'Find the places, people and moments that make a journey unforgettable.', destination: 'Kashmir' },
   { place: 'ISLAND TIME, ANYTIME', image: '/bali-coast.png', title: <>A little further.<br /><em>A lot more alive.</em></>, description: 'Trade the everyday for island coastlines and the freedom to slow down.', destination: 'Bali' },
   { place: 'TAKE THE SCENIC ROUTE', image: '/spiti.png', title: <>The best stories<br />start <em>out there.</em></>, description: 'Follow the open road to extraordinary landscapes and unexpected moments.', destination: 'Spiti' },
 ]
