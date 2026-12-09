@@ -5,6 +5,8 @@ import { Header, Footer } from '@/components/site-shell'
 import { DiscoveryPage, TripDetailPage } from '@/components/trip-pages'
 import { AboutPage, ContactPage, isPolicySlug, PolicyPage, StoriesPage, SupportPage } from '@/components/info-pages'
 import { getTrips } from '@/lib/cms'
+import { Gallery } from '@/components/gallery'
+import { BookingPreview } from '@/components/booking-preview'
 
 export default async function Inner({ params, searchParams }: { params: Promise<{ section: string; slug?: string[] }>; searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const { section, slug = [] } = await params
@@ -18,7 +20,9 @@ export default async function Inner({ params, searchParams }: { params: Promise<
       if (!trip) notFound()
       content = <TripDetailPage trip={trip} trips={trips}/>
     } else content = <DiscoveryPage trips={trips} query={query} destinations={section === 'destinations'}/>
-  } else if (section === 'about') content = <AboutPage/>
+  } else if (section === 'gallery') content = <Gallery/>
+  else if (section === 'plan') { const trips = await getTrips(); content = <BookingPreview trips={trips.map(({ slug, data }) => ({ slug, title: data.title }))} initialTrip={typeof query.trip === 'string' ? query.trip : undefined}/> }
+  else if (section === 'about') content = <AboutPage/>
   else if (section === 'stories') content = <StoriesPage/>
   else if (section === 'contact') content = <ContactPage/>
   else if (section === 'support' || section === 'faq') content = <SupportPage/>
