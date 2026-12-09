@@ -3,7 +3,7 @@ title: Andaman Island Hopping — December Sample
 location: Andaman Islands, India
 duration: 6 Days / 5 Nights
 category: Beach · Island Life · Adventure
-image: /bali-coast.png
+image: /trip-andaman-port-blair.png
 description: Explore Port Blair, Havelock and Neil Island on a relaxed island-hopping journey.
 region: India
 status: published

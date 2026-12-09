@@ -3,7 +3,7 @@ title: Almaty City & Mountains
 location: Almaty, Kazakhstan
 duration: 4 Days / 3 Nights
 category: Mountains · Culture
-image: /hero-mountains.png
+image: /trip-almaty.png
 description: Discover Almaty’s mountain scenery, historic landmarks and lively markets.
 region: International
 status: published

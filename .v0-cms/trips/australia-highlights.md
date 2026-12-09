@@ -3,7 +3,7 @@ title: Australia Highlights
 location: Sydney, Gold Coast and Melbourne, Australia
 duration: 11 Days / 10 Nights
 category: City · Culture · Adventure
-image: /hero-mountains.png
+image: /trip-australia.png
 description: Discover Sydney, the Gold Coast and Melbourne, with time for city sights and coastal scenery.
 region: International
 status: published

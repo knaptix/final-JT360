@@ -3,7 +3,7 @@ title: Andaman & Havelock Escape
 location: Andaman Islands, India
 duration: 5 Days / 4 Nights
 category: Beach · Island Life
-image: /bali-coast.png
+image: /trip-andaman-havelock.png
 description: A shorter island escape pairing Port Blair heritage with Havelock’s beaches.
 region: India
 status: published

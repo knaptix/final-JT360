@@ -3,7 +3,7 @@ title: Baku, Gabala & Sheki
 location: Azerbaijan
 duration: 8 Days / 7 Nights
 category: Culture · Mountains · Adventure
-image: /hero-mountains.png
+image: /trip-azerbaijan.png
 description: Discover Azerbaijan’s capital, mountain towns and historic landscapes.
 region: International
 status: published

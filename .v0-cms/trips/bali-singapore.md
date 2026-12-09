@@ -3,7 +3,7 @@ title: Bali & Singapore Discovery
 location: Bali and Singapore
 duration: 11 Days / 10 Nights
 category: Beach · Culture · Adventure
-image: /bali-coast.png
+image: /trip-singapore.png
 description: Combine Bali’s temples, islands and adventures with Singapore’s iconic sights.
 region: International
 status: published
