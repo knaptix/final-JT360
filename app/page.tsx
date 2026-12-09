@@ -5,6 +5,7 @@ import { TripFinder } from '@/components/trip-finder'
 import { TripGrid } from '@/components/trips'
 import { TravelHero } from '@/components/travel-hero'
 import { ThailandOffer } from '@/components/thailand-offer'
+import { InstagramFeature } from '@/components/instagram-feature'
 import { getTrips } from '@/lib/cms'
 
 const vibes = [
@@ -31,5 +32,6 @@ export default async function Home() {
     <section className="section wrap voices-section"><div><span className="eyebrow">TRAVELLER STORIES</span><h2>The best journeys are<br/><span>the ones we share.</span></h2></div><div><p>Real traveller experiences will appear here once they have been shared and approved.</p><Link href="/stories" className="text-link">Explore travel stories <ArrowRight size={16}/></Link></div></section>
     <section className="section wrap faq-section" id="faq"><div><span className="eyebrow">BEFORE YOU GO</span><h2>Good questions.<br/><span>Great trips.</span></h2><p>A little clarity for the road ahead.</p><Link href="/contact" className="text-link">Need more help? <ArrowRight size={16}/></Link></div><div>{faqs.map(([q,a])=><details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></section>
     <section className="final-cta"><div className="wrap"><span className="eyebrow light">THE WORLD IS WAITING</span><h2>Your next story<br/>is waiting.</h2><p>The world is too beautiful to experience only through a screen.</p><Link href="/trips" className="btn btn-light">Explore trips <ArrowRight size={17}/></Link></div></section>
+    <InstagramFeature/>
   </main><Footer/></>
 }
