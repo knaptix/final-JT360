@@ -1,11 +1,27 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { ArrowRight, MessageCircle, X } from 'lucide-react'
 
-export function EnquiryButton({ children, destination = '', className = 'btn btn-primary' }: { children: React.ReactNode; destination?: string; className?: string }) {
+export function EnquiryButton({ children, destination = '', className = 'btn btn-primary', autoOpenDelay, hideTrigger = false }: { children: React.ReactNode; destination?: string; className?: string; autoOpenDelay?: number; hideTrigger?: boolean }) {
   const dialogRef = useRef<HTMLDialogElement>(null)
+  const titleId = useId()
+  const descriptionId = useId()
   const [whatsappUrl, setWhatsappUrl] = useState('')
+
+  useEffect(() => {
+    if (autoOpenDelay === undefined) return
+    let timer: ReturnType<typeof setTimeout>
+    function openWhenAvailable() {
+      if (document.hidden || document.querySelector('dialog[open]')) {
+        timer = setTimeout(openWhenAvailable, 1000)
+        return
+      }
+      dialogRef.current?.showModal()
+    }
+    timer = setTimeout(openWhenAvailable, autoOpenDelay)
+    return () => clearTimeout(timer)
+  }, [autoOpenDelay])
 
   function submitEnquiry(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -30,13 +46,13 @@ export function EnquiryButton({ children, destination = '', className = 'btn btn
   }
 
   return <>
-    <button type="button" className={className} onClick={openDialog}>{children}</button>
-    <dialog ref={dialogRef} className="enquiry-dialog" aria-labelledby="enquiry-title" aria-describedby="enquiry-description">
+    {!hideTrigger && <button type="button" className={className} onClick={openDialog}>{children}</button>}
+    <dialog ref={dialogRef} className="enquiry-dialog" aria-labelledby={titleId} aria-describedby={descriptionId}>
       <div className="enquiry-modal">
         <div className="enquiry-modal-intro">
           <span className="enquiry-kicker">YOUR TRIP, YOUR WAY</span>
-          <h2 id="enquiry-title">Let&apos;s make it <em>yours.</em></h2>
-          <p id="enquiry-description">Tell us a little about your dream trip and our team can help shape the details.</p>
+          <h2 id={titleId}>Let&apos;s make it <em>yours.</em></h2>
+          <p id={descriptionId}>Tell us a little about your dream trip and our team can help shape the details.</p>
         </div>
         <button type="button" className="enquiry-close" aria-label="Close enquiry form" onClick={() => dialogRef.current?.close()}><X size={22}/></button>
         <form className="enquiry-form" onSubmit={submitEnquiry}>
