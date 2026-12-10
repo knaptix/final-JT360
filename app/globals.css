@@ -56,6 +56,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{
 .header-inner{height:88px;color:var(--ink)}
 .mobile-menu nav{top:100%}
 @media(max-width:1200px){.header-topbar-inner{padding:0 35px}}
-@media(max-width:1100px){.desktop-nav,.header-actions{display:none}.mobile-menu{display:block}.mobile-menu nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding:20px 35px;box-shadow:0 10px 20px rgba(16,59,67,.1)}.mobile-menu nav a{padding:10px 0}}
+@media(max-width:1320px){.desktop-nav,.header-actions{display:none}.mobile-menu{display:block}.mobile-menu nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding:20px 35px;box-shadow:0 10px 20px rgba(16,59,67,.1)}.mobile-menu nav a{padding:10px 0}}
 @media(max-width:600px){.header-topbar-inner{min-height:42px;padding:0 20px;gap:10px}.header-quote{gap:6px;font-size:11px}.header-quote-label{display:none}.header-support{gap:0;font-size:11px}.header-support a:last-child{display:none}.header-inner{height:76px}.mobile-menu nav{top:100%}}
 

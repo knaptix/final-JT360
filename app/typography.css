@@ -89,6 +89,10 @@ p {
   letter-spacing: -.01em;
 }
 
+.desktop-nav a {
+  font-size: 16.9px;
+}
+
 .btn,
 .header-cta,
 .finder-form button,
@@ -103,7 +107,8 @@ input, textarea, select, button {
 }
 
 @media (max-width: 1200px) {
-  .desktop-nav a, .find-booking { font-size: 12px; }
+  .find-booking { font-size: 12px; }
+  .desktop-nav a { font-size: 15.6px; }
 }
 
 @media (max-width: 600px) {
